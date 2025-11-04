@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login QA Playground</title>
+</head>
+<body>
+  <h2>Iniciar sesión</h2>
+  <input id="username" placeholder="Usuario" type="text">
+  <input id="password" placeholder="Contraseña" type="password">
+  <button id="login-btn" onclick="login()">Entrar</button>
+
+  <script>
+    function login() {
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('password').value;
+      if (user === 'admin' && pass === '1234') {
+        window.location.href = 'dashboard.html';
+      } else {
+        alert('Credenciales incorrectas');
+      }
+    }
+  </script>
+</body>
+</html>
